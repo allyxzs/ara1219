@@ -1,0 +1,18 @@
+[package]
+name = "ara1219"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1219 Logistics Simulator - local freight scenario and cost simulation, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1219"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1219"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
