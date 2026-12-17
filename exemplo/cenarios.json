@@ -1,0 +1,54 @@
+{
+  "scenarios": [
+    {
+      "consumptionKmPerLiter": 3.2,
+      "distanceKm": 420,
+      "fuelPricePerLiter": 6.1,
+      "name": "Capital to Port",
+      "otherCosts": 240,
+      "ratePerKm": 3.8,
+      "tolls": 185,
+      "weightKg": 12000
+    },
+    {
+      "consumptionKmPerLiter": 3.5,
+      "distanceKm": 780,
+      "fuelPricePerLiter": 5.95,
+      "name": "Capital to Inland Hub",
+      "otherCosts": 380,
+      "ratePerKm": 3.4,
+      "tolls": 310,
+      "weightKg": 15000
+    },
+    {
+      "consumptionKmPerLiter": 4.1,
+      "distanceKm": 180,
+      "fuelPricePerLiter": 6.25,
+      "name": "Regional Short Haul",
+      "otherCosts": 120,
+      "ratePerKm": 4.6,
+      "tolls": 64,
+      "weightKg": 4000
+    },
+    {
+      "consumptionKmPerLiter": 3.0,
+      "distanceKm": 1450,
+      "fuelPricePerLiter": 5.8,
+      "name": "Long Haul North",
+      "otherCosts": 650,
+      "ratePerKm": 3.05,
+      "tolls": 420,
+      "weightKg": 18000
+    },
+    {
+      "consumptionKmPerLiter": 3.6,
+      "distanceKm": 640,
+      "fuelPricePerLiter": 6.0,
+      "name": "Backhaul Opportunity",
+      "otherCosts": 200,
+      "ratePerKm": 2.9,
+      "tolls": 150,
+      "weightKg": 9000
+    }
+  ]
+}
