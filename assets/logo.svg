@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1219">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#818cf8"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#0a0b24"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<path d="M48 168 C90 168, 92 96, 128 96 S178 64, 192 64" fill="none" stroke="url(#g)" stroke-width="9" stroke-linecap="round" stroke-dasharray="2 16"/>
+<circle cx="48" cy="168" r="13" fill="#6366f1" stroke="#eef2ff" stroke-width="4"/>
+<circle cx="128" cy="96" r="11" fill="#a78bfa" stroke="#eef2ff" stroke-width="4"/>
+<path d="M192 38 L214 50 V74 L192 86 L170 74 V50 Z" fill="none" stroke="#818cf8" stroke-width="7" stroke-linejoin="round"/>
+<path d="M170 50 L192 62 L214 50 M192 62 V86" fill="none" stroke="#818cf8" stroke-width="5"/>
+<text x="120" y="212" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="#eef2ff">ARA 1219</text>
+</svg>
